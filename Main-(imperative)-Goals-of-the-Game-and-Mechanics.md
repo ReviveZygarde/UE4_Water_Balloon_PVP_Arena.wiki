@@ -1,1 +1,22 @@
-----
+# Imperative Goals
+
+The are three different imperative (critical) goals that are achieved through different conditionals depending on the mechanics of the game in real time. The three goals are **removing** opponents in the arena, **finding** water fountains to fill up your water balloons, as well as NPCs to talk to once your water balloon supply runs out, and lastly, **optimizing** your water balloon usage.
+
+***
+
+## The goal of Removing
+
+Since this is a PVP game, the big objective is to eliminate your enemies by throwing water balloons. However, you have a limited supply of balloons, and it involves more than just throwing balloons at people…
+
+## ...But if you run out of water balloons, you need to find!
+
+As you are on a limited supply of balloons, if you run out, you need to find NPCs with a bag on a table next to them to give you the max amount of balloons you can carry (for example, the max capacity of balloons a player can carry is 6). After finding the NPCs, you must use stealthy maneuvers and avoid getting hit while you are finding water fountains that are colored green to actually fill the balloons with water (the balloons will be filled up instantaneously so you can get right back in on the action).
+
+## After replenishing, it's time to optimize.
+
+You can’t throw water balloons aimlessly. Keep in mind that the player must carefully aim, then throw balloons while running (or however they wish to attack) and have that balloon hit the opponent for the game to progress. There is a time and place to throw balloons, so the player must feel confident enough to throw the balloon at the opponent, because your Balloon Stock will decrease. **You have to be cautious not to use all your balloons** at once, or else **you'll have to repeat the process of finding** sooner.
+
+***
+### Detailed Imperative Goal Loop Diagram of the Game
+
+![](https://i.imgur.com/S0ImbxW.png)
