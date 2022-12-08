@@ -5,3 +5,5 @@
 ## What is this?
 This is a level for an imaginative (or rather fictitious) game. The premise of the game is a PVP-based water balloon battle.
 
+If you wanna learn more about the mechanics and main ideas for this fictitious game, you can [check this out!](https://github.com/ReviveZygarde/UE4_Water_Balloon_PVP_Arena/wiki/Main-(imperative)-Goals-of-the-Game-and-Mechanics)
+
