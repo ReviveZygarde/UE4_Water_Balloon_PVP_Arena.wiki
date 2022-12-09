@@ -1,5 +1,3 @@
-**NOTE**: Descriptions are going to be added underneath these pictures soon!
-
 ***
 ## Top-down Birds Eye View of the Map
 ###### D E T A I L
