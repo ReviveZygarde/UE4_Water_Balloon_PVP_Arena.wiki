@@ -1,7 +1,7 @@
 ***
 ## Top-down Birds Eye View of the Map
 ###### D E T A I L
-Here is a top-down camera view of the map. The players begin with a stock of 6 filled water balloons, and spawn in random areas of the map in every match. Each marked focal point in the map will be explained below.
+Here is a top-down camera view of the map. The players begin with a stock of 6 filled water balloons, and spawn in random areas of the map in every match. If this were to be in a real game, this would be in the early game, where the difficulty is not that high. Each marked focal point in the map will be explained below.
 
 ![](https://i.imgur.com/Vv8wP6a.png)
 
