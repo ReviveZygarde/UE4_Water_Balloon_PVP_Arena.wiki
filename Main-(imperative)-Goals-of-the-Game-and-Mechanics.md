@@ -1,3 +1,8 @@
+# Rules of the Game
+
+- You are given a set amount of water balloons, and you must find opponents to throw the water balloons at. In order to get the opponent removed from the match entirely, they must be hit **3** times (by anyone). The last one standing wins.
+- There is a co-op mode where 2 teams can compete. This is where the rule of three plays, where one person can become the meat shield (if they choose to be the tank), or one has a bigger supply of water balloons to distribute to other teammates if their supply is low or empty (the healer). Everyone in the team has the responsibility to deal damage, and the roles of each person isn't followed in a traditional sense (where they stick to one role and that only). **Everyone must contribute to dealing damage to their opponents.**
+
 # Imperative Goals
 
 The are three different imperative (critical) goals that are achieved through different conditionals depending on the mechanics of the game in real time. The three goals are **removing** opponents in the arena, **finding** water fountains to fill up your water balloons, as well as NPCs to talk to once your water balloon supply runs out, and lastly, **optimizing** your water balloon usage.
