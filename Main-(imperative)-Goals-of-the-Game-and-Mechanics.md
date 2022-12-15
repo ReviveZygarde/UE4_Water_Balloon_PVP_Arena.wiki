@@ -17,6 +17,6 @@ As you are on a limited supply of balloons, if you run out, you need to find NPC
 You can’t throw water balloons aimlessly. Keep in mind that the player must carefully aim, then throw balloons while running (or however they wish to attack) and have that balloon hit the opponent for the game to progress. There is a time and place to throw balloons, so the player must feel confident enough to throw the balloon at the opponent, because your Balloon Stock will decrease. **You have to be cautious not to use all your balloons** at once, or else **you'll have to repeat the process of finding** sooner.
 
 ***
-### Detailed Imperative Goal Loop Diagram of the Game
+### Detailed Imperative Goal Loop Diagram of the Game (The "mickey mouse diagram")
 
 ![](https://i.imgur.com/S0ImbxW.png)
