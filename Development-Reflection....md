@@ -31,7 +31,7 @@ The feedback I received was somewhat mixed. The ideas on paper were good, but in
 ## Scrap and Repurpose
 While I was changing the outdoors area of the map, specifically the city park, I thought to myself "this looks like a really stupid *Splatoon* map..." and that was when the idea sparked.
 
-I wanted to involve something kid-friendly, like water balloons, since in my childhood, there would be kids doing water balloon fights at playgrounds during the summer, and I wanted to make the premise of the game around that: kids having water balloon fights. That was when I scrapped the detective's office and noir theme completely, and made some improvisations to the outdoor area to create a bright and lively map for a fictitious water balloon PVP game.
+I wanted to involve something kid-friendly, like water balloons, since in my childhood, there would be kids doing water balloon fights at playgrounds during the summer, and I wanted to make the premise of the game around that: kids having water balloon fights. That was when I scrapped the detective's office and noir theme completely, and made some improvisations to the outdoor area to create a bright and lively map for a fictitious water balloon PVP game. This also led to scaling down the map a significant amount that could fit within the time constraints!
 
 ## The Birth of New Ideas
 
