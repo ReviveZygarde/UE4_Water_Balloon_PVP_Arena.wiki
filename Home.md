@@ -7,3 +7,5 @@ This is a level for an imaginative (or rather fictitious) game. The premise of t
 
 If you wanna learn more about the mechanics and main ideas for this fictitious game, you can [check this out!](https://github.com/ReviveZygarde/UE4_Water_Balloon_PVP_Arena/wiki/Main-(imperative)-Goals-of-the-Game-and-Mechanics)
 
+[Playthrough Video of the Map](https://www.youtube.com/watch?v=jxu0sQG7dII)
+
