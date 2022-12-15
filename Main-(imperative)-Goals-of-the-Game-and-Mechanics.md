@@ -20,3 +20,12 @@ You can’t throw water balloons aimlessly. Keep in mind that the player must ca
 ### Detailed Imperative Goal Loop Diagram of the Game (The "mickey mouse diagram")
 
 ![](https://i.imgur.com/S0ImbxW.png)
+
+***
+### Tension and Release
+As usual with any other PVP game, there will be chokepoints, and these can be sporadic throughout the entire map. 
+
+- When combat gets initiated between opponents, **that is when the tension increases.** The tension then slowly goes down as players part ways, running and seeking shelter to protect themselves, or using stealthy maneuvers, **causing the tension to decrease.**
+- **Tension also increases when the player runs out of water balloons** and needs to find the sideline NPCs to retrieve a new stock, and the tension still persists until a water fountain has been found, because the player is still vulnerable to attacks and cannot retaliate.
+
+![](https://i.imgur.com/QZs4svl.png)
