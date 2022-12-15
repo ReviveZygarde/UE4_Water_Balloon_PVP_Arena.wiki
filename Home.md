@@ -9,3 +9,4 @@ If you wanna learn more about the mechanics and main ideas for this fictitious g
 
 [Playthrough Video of the Map](https://www.youtube.com/watch?v=jxu0sQG7dII)
 
+[Download (Google Drive, file is 4GB and exceeds GitHub's filesize limit)](https://drive.google.com/file/d/1napnY7Fmf43Rp0leAtFGz_1w0rTKpDzc/view?usp=share_link)
